@@ -31,6 +31,29 @@ The package deliberately does **not** provide authentication, authorization, dat
 - npm
 - TypeScript 5.4 or newer (development)
 
+## npm package
+
+The repository is prepared for publication as **`@wendesk/dev-toolkit`**. The npm package is not considered published until the first successful release appears on the npm registry.
+
+After publication, install it with:
+
+```bash
+npm install @wendesk/dev-toolkit
+```
+
+Then import the public helpers:
+
+```ts
+import {
+  AppError,
+  createRequestId,
+  paginate,
+  parsePositiveInteger
+} from "@wendesk/dev-toolkit";
+```
+
+Releases are intended to be published from version tags using the GitHub Actions workflow in `.github/workflows/publish.yml` and npm trusted publishing (OIDC). See the npm documentation for [trusted publishers](https://docs.npmjs.com/trusted-publishers/).
+
 ## Get started
 
 Clone the repository and install its development dependencies:
